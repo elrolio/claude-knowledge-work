@@ -1,0 +1,32 @@
+{
+  "name": "claude-knowledge-work",
+  "version": "1.0.0",
+  "author": "elrolio",
+  "description": "Compound learning system for knowledge workers. Turns every Claude Code session into accumulated intelligence through structured capture, reflection, and pattern extraction.",
+  "license": "MIT",
+  "repository": "https://github.com/elrolio/claude-knowledge-work",
+  "skills": [
+    "skills/diary",
+    "skills/reflect",
+    "skills/strategic-interview",
+    "skills/workflow-compound",
+    "skills/workflow-review"
+  ],
+  "agents": [
+    "agents/compound/pattern-extractor.md",
+    "agents/compound/template-creator.md",
+    "agents/compound/preference-learner.md",
+    "agents/compound/failure-analyzer.md",
+    "agents/review/clarity-reviewer.md",
+    "agents/review/devil-advocate.md",
+    "agents/review/sensitivity-scanner.md"
+  ],
+  "templates": [
+    "templates/insight-file.md",
+    "templates/decision-log.md",
+    "templates/session-capture.md"
+  ],
+  "hooks": [
+    "hooks/compound-phase-enforcer.sh"
+  ]
+}

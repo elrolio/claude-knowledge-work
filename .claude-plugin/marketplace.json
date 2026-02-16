@@ -1,0 +1,29 @@
+{
+  "listing": {
+    "title": "Claude Knowledge Work",
+    "tagline": "Turn every session into compound intelligence",
+    "category": "productivity",
+    "tags": [
+      "knowledge-work",
+      "compound-learning",
+      "strategic-intelligence",
+      "session-capture",
+      "reflection",
+      "editing-pipeline",
+      "research",
+      "pattern-extraction"
+    ],
+    "icon": "brain",
+    "featured_packs": ["core-compound", "editing", "strategy"],
+    "prerequisites": {
+      "optional_mcps": [
+        "core-memory (for persistent knowledge graph)",
+        "exa (for web research skills)",
+        "notion (for meeting notes integration)"
+      ]
+    }
+  },
+  "install": {
+    "post_install_message": "Run /reflect to start your first compound learning session. See README.md for pack descriptions and setup."
+  }
+}
