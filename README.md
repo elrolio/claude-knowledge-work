@@ -4,7 +4,7 @@ A compound learning system for Claude Code. Not a prompt collection — a system
 
 ## What This Is
 
-28 skills, 7 agents, and a compound learning loop, packaged as a Claude Code plugin. It turns Claude Code into a structured knowledge work environment for research, strategy, writing, and analysis.
+18 skills, 7 agents, and a compound learning loop, packaged as a Claude Code plugin. It turns Claude Code into a structured knowledge work environment for research, strategy, writing, and analysis.
 
 The core idea: every session should make the next session better. Skills capture lessons from real use. Insight files accumulate institutional knowledge. Review agents catch what you miss. The system compounds over time.
 
@@ -29,7 +29,7 @@ Paste both lines into Claude Code:
 /plugin install claude-knowledge-work@elrolio
 ```
 
-That's it. The plugin adds all 28 skills, 7 agents, and the compound-phase hook.
+That's it. The plugin adds all 18 skills, 7 agents, and the compound-phase hook.
 
 ## Install Paths
 
@@ -121,36 +121,28 @@ The writing quality layer. Includes a 7-sweep clarity editor, a de-LLMification 
 | `edit-for-linkedin` | LinkedIn post formatting and hooks |
 | `edit-for-x` | X/Twitter thread structure and formatting |
 
-### Strategy Pack (14 skills)
+### Strategy Pack (8 skills)
 
 Expert methodologies encoded as skills. Each one implements a specific framework from a specific practitioner — not generic advice.
 
 | Skill | What It Does |
 |-------|-------------|
 | `market-health-check` | Market sizing with TL;DR templates and validation |
-| `growth-anti-patterns` | 10 growth anti-patterns framework (Elena Verna) |
 | `six-growth-engines` | Growth engine classification and strategy |
 | `pricing-strategy` | Pricing model analysis and recommendations |
 | `launch-strategy` | Launch planning with phased execution |
 | `content-strategy` | Content planning and editorial strategy |
-| `marketing-execution` | Campaign execution planning |
-| `marketing-psychology` | Behavioral psychology applied to marketing |
-| `creative-ideation` | Structured creative brainstorming |
 | `market-anthropology` | Qualitative market research methodology |
-| `statistical-analysis` | Data analysis with statistical rigor |
-| `viral-productivity-hooks` | Viral loop and product-led growth mechanics |
 | `barrier-inversion` | Turning objections into selling points |
-| `gaccs-framework` | Growth, Acquisition, Conversion, Channel, Strategy |
+| `gaccs-framework` | Campaign planning: Goals, Audience, Channels, Creative, Stakeholders |
 
-### Research Pack (3 skills)
+### Research Pack (1 skill)
 
-Search and synthesis across documents, memory, and external sources.
+Federated search across documents, memory, and connected tools.
 
 | Skill | What It Does |
 |-------|-------------|
 | `recall` | Federated search across vault, memory, and connected tools |
-| `semantic-search` | Semantic document search with reranking |
-| `best-practices-comparison` | Comparative analysis of industry approaches |
 
 ## What's Included
 
@@ -161,13 +153,11 @@ claude-knowledge-work/
 ├── LICENSE                # MIT
 ├── .claude-plugin/
 │   └── plugin.json        # Plugin manifest
-├── skills/                # All 28 skills, one folder each
+├── skills/                # All 18 skills, one folder each
 │   ├── diary/             # Decision-log extraction (10 memory types)
 │   ├── reflect/           # Cross-session pattern analysis
 │   ├── strategic-interview/ # Socratic problem modeling
-│   ├── workflow-compound/ # Automated compound phase
-│   ├── workflow-review/   # Stakes-based review orchestration
-│   └── ...                # + 23 editing, strategy, and research skills
+│   └── ...                # + 15 editing, strategy, and research skills
 ├── docs/packs/            # Pack groupings: editing, strategy, research
 ├── agents/
 │   ├── compound/          # 4 agents for automated learning extraction

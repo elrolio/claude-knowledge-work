@@ -361,8 +361,6 @@ This skill works best when chained with other skills. Use these in combination f
 | Skill | Purpose |
 |-------|---------|
 | `emily-kramer-messaging` | Messaging framework for content pillars. Use to validate that pillar topics align with core messaging hierarchy and that each content piece reinforces the right value proposition. |
-| `marketing-psychology` | Mental models for content that converts. Apply psychological principles (loss aversion, social proof, anchoring) to shareable content and CTA strategy within each pillar. |
-| `creative-ideation` | Campaign concept generation. When content strategy calls for shareable thought leadership or data-driven pieces, use this to generate unexpected angles and creative hooks. |
 
 ### Production and Distribution
 
@@ -377,7 +375,6 @@ This skill works best when chained with other skills. Use these in combination f
 1. **Research phase**: Run `smaug-digest` for trending signals, then `competitor-alternatives` for gap analysis
 2. **Strategy phase**: Apply this skill to build pillars and prioritize topics
 3. **Messaging alignment**: Validate pillars against `emily-kramer-messaging` framework
-4. **Ideation**: Use `creative-ideation` for shareable content angles, `marketing-psychology` for conversion-focused framing
 5. **Production**: Draft with `edit-for-blog`, then adapt for distribution via `edit-for-linkedin` and `edit-for-x`
 
 ---

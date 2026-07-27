@@ -348,7 +348,6 @@ When applying this Skill, provide:
 ## Integration with Other Skills
 
 - Builds on **emily-kramer-channel-fit** (channel strategy per engine)
-- Validates with **growth-anti-patterns** (avoid single engine addiction)
 - Informs **gaccs-framework** (channels section of campaign planning)
 - Works with **elena-verna-plg** (lifecycle and virality engines)
 

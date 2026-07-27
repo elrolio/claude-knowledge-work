@@ -224,19 +224,16 @@ Chain this skill with other vault skills for end-to-end pricing work:
 | `elena-verna-plg` | PLG monetization engine, free-to-paid conversion patterns | Designing freemium/free-trial models, deciding when to introduce paid tiers, optimizing conversion from free to paid |
 | `finance-ready` | Transform pricing analysis into Finance-review format | Presenting pricing recommendations, price increase proposals, or packaging changes to Finance stakeholders |
 | `market-health-check` | Market sizing context for pricing decisions | Grounding price points in TAM/SAM reality, validating pricing headroom against market size |
-| `marketing-psychology` | Pricing psychology mental models (anchoring, charm pricing, decoy effect) | Refining pricing page design, tier presentation order, and psychological framing of price points |
 
 **Typical chains:**
 - Pricing research > `finance-ready` for stakeholder presentation
 - `market-health-check` > this skill for market-grounded pricing
 - `elena-verna-plg` > this skill for PLG monetization timing and tier design
-- This skill > `marketing-psychology` for pricing page optimization
 
 ---
 
 ## Related Skills
 
-- **marketing-psychology**: For pricing psychology principles (anchoring, decoy, framing)
 - **elena-verna-plg**: For PLG monetization timing and conversion patterns
 - **finance-ready**: For presenting pricing analysis to Finance
 - **market-health-check**: For market sizing context

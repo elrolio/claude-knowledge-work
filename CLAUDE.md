@@ -132,12 +132,9 @@ Skills are self-improving. After running a skill on real work:
 
 ### Research Pack (`skills/`)
 - `/recall` — Federated search across vault, memory, and tools
-- `/semantic-search` — Semantic document search
 - `/best-practices` — Comparative analysis of industry approaches
 
 ### Workflow Skills
-- `workflow-compound` — Automated compound phase execution
-- `workflow-review` — Stakes-based review orchestration
 
 ## Review Agents
 

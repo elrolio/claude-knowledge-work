@@ -286,7 +286,6 @@ When applying this Skill, provide:
 - Uses **emily-kramer-channel-fit** (channel strategy)
 - Applies **emily-kramer-messaging** (creative/message development)
 - Works with **customer-intelligence** (audience definition)
-- Coordinates with **creative-ideation** (creative development)
 
 ---
 

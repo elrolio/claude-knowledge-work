@@ -217,7 +217,6 @@ When applying this Skill, provide:
 ## Integration with Other Skills
 
 - Complements **april-dunford-positioning** (differentiation through inversion)
-- Works with **creative-ideation** (barrier inversion generates concepts)
 - Supports **emily-kramer-messaging** (inversion as core message)
 - Validates with **customer-intelligence** (barriers from customer evidence)
 - Enhances **naming-the-enemy** (barrier IS the enemy)

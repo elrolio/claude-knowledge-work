@@ -1,6 +1,6 @@
 {
   "name": "claude-knowledge-work",
-  "description": "Compound learning system for knowledge work. 28 skills across editing, research, and strategy, 7 review and compound agents, and a four-phase workflow that extracts patterns, templates, and failure modes into insight files so each session makes the next one sharper.",
+  "description": "Compound learning system for knowledge work. 18 skills across editing, research, and strategy, 7 review and compound agents, and a four-phase workflow that extracts patterns, templates, and failure modes into insight files so each session makes the next one sharper.",
   "version": "1.1.0",
   "author": {
     "name": "Matthew Scott",
