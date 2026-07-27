@@ -119,7 +119,7 @@ Skills are self-improving. After running a skill on real work:
 - `/reflect` — Cross-session pattern analysis
 - `/strategic-interview` — Socratic problem modeling and validation
 
-### Editing Pack (`packs/editing/`)
+### Editing Pack (`skills/`)
 - `/clarity` — 7-sweep structural and rhetorical editing
 - `/de-llm` — Strip AI-generated patterns from writing
 - `/accuracy` — Evidence and claim validation
@@ -127,10 +127,10 @@ Skills are self-improving. After running a skill on real work:
 - `/edit-for-linkedin` — LinkedIn post formatting
 - `/edit-for-x` — X/Twitter thread formatting
 
-### Strategy Pack (`packs/strategy/`)
+### Strategy Pack (`skills/`)
 14 skills covering market analysis, growth strategy, pricing, launch planning, content strategy, and more. Each skill encodes a specific expert methodology.
 
-### Research Pack (`packs/research/`)
+### Research Pack (`skills/`)
 - `/recall` — Federated search across vault, memory, and tools
 - `/semantic-search` — Semantic document search
 - `/best-practices` — Comparative analysis of industry approaches

@@ -1,32 +1,31 @@
 {
   "name": "claude-knowledge-work",
-  "version": "1.0.0",
-  "author": "elrolio",
-  "description": "Compound learning system for knowledge workers. Turns every Claude Code session into accumulated intelligence through structured capture, reflection, and pattern extraction.",
-  "license": "MIT",
+  "description": "Compound learning system for knowledge work. 28 skills across editing, research, and strategy, 7 review and compound agents, and a four-phase workflow that extracts patterns, templates, and failure modes into insight files so each session makes the next one sharper.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Matthew Scott",
+    "url": "https://github.com/elrolio"
+  },
+  "homepage": "https://elrolio.mintlify.app",
   "repository": "https://github.com/elrolio/claude-knowledge-work",
-  "skills": [
-    "skills/diary",
-    "skills/reflect",
-    "skills/strategic-interview",
-    "skills/workflow-compound",
-    "skills/workflow-review"
+  "license": "MIT",
+  "keywords": [
+    "knowledge-work",
+    "compound-learning",
+    "editing",
+    "strategy",
+    "research",
+    "session-capture",
+    "marketing",
+    "product-marketing"
   ],
   "agents": [
-    "agents/compound/pattern-extractor.md",
-    "agents/compound/template-creator.md",
-    "agents/compound/preference-learner.md",
-    "agents/compound/failure-analyzer.md",
-    "agents/review/clarity-reviewer.md",
-    "agents/review/devil-advocate.md",
-    "agents/review/sensitivity-scanner.md"
-  ],
-  "templates": [
-    "templates/insight-file.md",
-    "templates/decision-log.md",
-    "templates/session-capture.md"
-  ],
-  "hooks": [
-    "hooks/compound-phase-enforcer.sh"
+    "./agents/compound/pattern-extractor.md",
+    "./agents/compound/template-creator.md",
+    "./agents/compound/preference-learner.md",
+    "./agents/compound/failure-analyzer.md",
+    "./agents/review/clarity-reviewer.md",
+    "./agents/review/devil-advocate.md",
+    "./agents/review/sensitivity-scanner.md"
   ]
 }

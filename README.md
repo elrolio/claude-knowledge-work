@@ -22,29 +22,33 @@ This grew out of months of daily knowledge work — marketing strategy, competit
 
 ## Quick Start
 
-```bash
-/install elrolio/claude-knowledge-work
+Paste both lines into Claude Code:
+
+```
+/plugin marketplace add elrolio/skills
+/plugin install claude-knowledge-work@elrolio
 ```
 
-That's it. The plugin adds skills, agents, hooks, and the CLAUDE.md that configures the four-phase workflow.
+That's it. The plugin adds all 28 skills, 7 agents, and the compound-phase hook.
 
 ## Install Paths
 
-### Plugin Install (recommended)
-```bash
-/install elrolio/claude-knowledge-work
+### Plugin install (recommended)
 ```
-Installs everything. Skills are available immediately via slash commands.
+/plugin marketplace add elrolio/skills
+/plugin install claude-knowledge-work@elrolio
+```
+Installs everything. Skills are available immediately by name.
 
-### Full Clone
+### Full clone
 ```bash
 git clone https://github.com/elrolio/claude-knowledge-work.git
-cp -r claude-knowledge-work/.claude/skills/* ~/.claude/skills/
+cp -R claude-knowledge-work/skills/* ~/.claude/skills/
 ```
 For people who want to read the source, modify skills, or contribute.
 
-### Cherry-Pick
-Browse the `packs/` and `skills/` directories. Copy individual skill folders into your own `.claude/skills/` directory. Each skill is self-contained.
+### Cherry-pick
+Browse `skills/`. Copy any individual skill folder into your own `.claude/skills/` directory — each one is self-contained. The pack groupings (editing, research, strategy) are documented in [`docs/packs/`](docs/packs).
 
 ## Core Concepts
 
@@ -155,16 +159,16 @@ claude-knowledge-work/
 ├── CLAUDE.md              # Plugin instructions (loaded by Claude Code)
 ├── README.md              # This file
 ├── LICENSE                # MIT
-├── packs/
-│   ├── editing/           # 6 writing/editing skills
-│   ├── strategy/          # 14 strategy/analysis skills
-│   └── research/          # 3 search/synthesis skills
-├── skills/
+├── .claude-plugin/
+│   └── plugin.json        # Plugin manifest
+├── skills/                # All 28 skills, one folder each
 │   ├── diary/             # Decision-log extraction (10 memory types)
 │   ├── reflect/           # Cross-session pattern analysis
 │   ├── strategic-interview/ # Socratic problem modeling
 │   ├── workflow-compound/ # Automated compound phase
-│   └── workflow-review/   # Stakes-based review orchestration
+│   ├── workflow-review/   # Stakes-based review orchestration
+│   └── ...                # + 23 editing, strategy, and research skills
+├── docs/packs/            # Pack groupings: editing, strategy, research
 ├── agents/
 │   ├── compound/          # 4 agents for automated learning extraction
 │   └── review/            # 3 agents for validation
